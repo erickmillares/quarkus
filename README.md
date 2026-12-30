@@ -12,10 +12,6 @@ API REST para la gestión de estudiantes (CRUD) desarrollada con Quarkus, Hibern
 
 ## Endpoints CRUD y comandos `curl`
 
-> **Nota para Windows PowerShell:** usar `curl.exe` (no `curl`, que es alias de `Invoke-WebRequest`) y el operador `--%` cuando se envíe JSON para evitar problemas de escape de comillas.
->
-> **Nota para Bash / CMD / Linux / macOS:** usar `curl` normal y sustituir `--%` por nada, manteniendo las comillas dobles con `\"` (en Bash se puede usar comillas simples exteriores).
-
 ### 1. Crear estudiante (POST)
 
 - **Método:** `POST`
